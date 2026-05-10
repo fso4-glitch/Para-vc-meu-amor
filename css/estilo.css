@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: linear-gradient(#1a001f, #330033);
+    color: white;
+    text-align: center;
+}
+
+/* telas */
+.tela {
+    display: none;
+    height: 100vh;
+    padding: 40px;
+}
+
+.tela.ativa {
+    display: block;
+}
+
+/* títulos */
+h1 span {
+    color: #ff4da6;
+}
+
+/* botão */
+button {
+    background: #ff3385;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* grid fotos */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* botão fugir */
+.nao {
+    position: absolute;
+}

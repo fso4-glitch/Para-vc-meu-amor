@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nossa História ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TELA 1 -->
+<section class="tela ativa">
+    <h1>eu fiz isso porque você merece algo <span>único</span>...</h1>
+    <p>cada detalhe foi pensado com amor ❤️</p>
+    <button onclick="proxima()">clica aqui 💖</button>
+</section>
+
+<!-- TELA 2 -->
+<section class="tela">
+    <h1>nossa história 💞</h1>
+    <p>quando percebi que era você… tudo mudou.</p>
+    <button onclick="proxima()">continuar</button>
+</section>
+
+<!-- TELA 3 (FOTOS) -->
+<section class="tela">
+    <h1>nossos momentos ❤️</h1>
+    <div class="grid">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+        <img src="foto4.jpg">
+        <img src="foto5.jpg">
+    </div>
+    <button onclick="proxima()">continuar</button>
+</section>
+
+<!-- TELA 4 -->
+<section class="tela">
+    <h1>o que eu sinto por você…</h1>
+    <p>
+        você é meu abrigo, meu sorriso, minha paz.  
+        se eu pudesse escolher mil vezes… ainda seria você ❤️
+    </p>
+    <button onclick="proxima()">tem mais...</button>
+</section>
+
+<!-- TELA 5 -->
+<section class="tela">
+    <h1>surpresa 💘</h1>
+    <p>quer continuar essa história comigo?</p>
+    <button class="sim" onclick="alert('sabia 😏❤️')">sim! ❤️</button>
+    <button class="nao" onmouseover="fugir(this)">não 😅</button>
+</section>
+
+<!-- TELA FINAL -->
+<section class="tela">
+    <h1>feliz dia dos namorados 💖</h1>
+    <p>
+        obrigado por existir na minha vida…  
+        eu te amo hoje e sempre ❤️
+    </p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
